@@ -6,12 +6,8 @@
 (() => {
   "use strict";
 
-  const prefersReducedMotion =
-    typeof window.matchMedia === "function" &&
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
   const state = {
-    motionPaused: prefersReducedMotion,
+    motionPaused: false,
     pointer: { x: window.innerWidth * 0.5, y: window.innerHeight * 0.4, active: false },
     smoothPointer: { x: window.innerWidth * 0.5, y: window.innerHeight * 0.4 },
     time: 0,
