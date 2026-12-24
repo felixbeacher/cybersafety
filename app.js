@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CyberSafe — Moving Graphics & UI Engine
+   CyberSafety — Moving Graphics & UI Engine
    Subtle moving hero dots, coastal waves, radar shield, optical fibre & toggle
    ========================================================================== */
 
